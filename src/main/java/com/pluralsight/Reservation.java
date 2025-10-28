@@ -80,7 +80,3 @@ package com.pluralsight;
             return getPrice() * numberOfNights;
         }
     }
-
-
-
-}

@@ -60,12 +60,17 @@ public class Employee {
         this.hoursWorked = hoursWorked;
     }
 
+//40 hours remainder anything > 40 hours is the overtime
 
     public double getOvertimeHours() {
-        if (hoursWorked > 40)
-
-            return overtimeHours;
+        if (hoursWorked > 40) {
+            return hoursWorked - 40;
+        } else {
+            return 0;
+        }
     }
+
+
     //Modify the Room class to add checkIn(), checkout() and cleanroom()
     //methods to the room.
     //Once a room has been checked in, it should be occupied and marked as dirty.
